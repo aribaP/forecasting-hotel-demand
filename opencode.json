@@ -1,0 +1,12 @@
+{
+  "permission": {
+    "edit": "ask",
+    "shell": {
+      "*": "ask",
+      "pytest *": "allow",
+      "openspec *": "allow",
+      "git diff*": "allow",
+      "git push *": "deny"
+    }
+  }
+}
