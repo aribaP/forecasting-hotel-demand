@@ -1,0 +1,17 @@
+schema: spec-driven
+context: |
+  Weekly hotel room-night demand forecasting for two hotels in Portugal
+  (Resort Hotel in the Algarve and City Hotel in Lisbon) using the
+  Hotel Booking Demand dataset (António et al., 2019).
+  Train split: 1 July 2015 to 28 February 2017 (~87 weeks).
+  Test split: March to August 2017 (26 weeks, never used for fitting).
+  Python 3.12, pandas, statsmodels, scikit-learn, matplotlib, pytest,
+  chronos-forecasting (torch, transformers).
+  Raw data in data/raw/ is never committed to Git.
+rules:
+  proposal:
+    - Write all artifacts in English
+  specs:
+    - Every requirement must have at least one testable WHEN/THEN scenario
+  tasks:
+    - Every task ends with a pytest test using expected values and tight tolerances
